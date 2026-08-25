@@ -600,6 +600,39 @@ ol {
   }
 }
 
+.about-block {
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.about-subtitle {
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  margin-bottom: 1.25rem;
+  max-width: none;
+}
+
+.about-block .about-list {
+  max-width: 48ch;
+}
+
+.about-contacts {
+  display: grid;
+  gap: 0.65rem;
+  font-size: 1.2rem;
+}
+
+.about-contacts a {
+  color: var(--ink-soft);
+  transition: color 0.2s ease;
+}
+
+.about-contacts a:hover {
+  color: var(--accent);
+}
+
+.about-projects .project {
+  cursor: default;
+}
+
 /* Skills */
 
 .skills {
